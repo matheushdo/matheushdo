@@ -1,12 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="420" height="190" viewBox="0 0 420 190" role="img" aria-label="Contribuições no último ano: 310; Dias com atividade: 45; Maior sequência de dias: 5; Repositórios públicos: 4" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="190" viewBox="0 0 420 190" role="img" aria-label="Contribuições no último ano: 295; Dias com atividade: 44; Maior sequência de dias: 5; Repositórios públicos: 3" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif">
 <rect x=".5" y=".5" width="419" height="189" rx="6" fill="#ffffff" stroke="#d1d9e0"/>
 <text x="24" y="37" font-size="17" font-weight="600" fill="#0969da">Atividade no GitHub</text>
 <text x="24" y="73" font-size="15" fill="#59636e">Contribuições no último ano</text>
-<text x="396" y="73" font-size="16" font-weight="600" text-anchor="end" fill="#1f2328">310</text>
+<text x="396" y="73" font-size="16" font-weight="600" text-anchor="end" fill="#1f2328">295</text>
 <text x="24" y="103" font-size="15" fill="#59636e">Dias com atividade</text>
-<text x="396" y="103" font-size="16" font-weight="600" text-anchor="end" fill="#1f2328">45</text>
+<text x="396" y="103" font-size="16" font-weight="600" text-anchor="end" fill="#1f2328">44</text>
 <text x="24" y="133" font-size="15" fill="#59636e">Maior sequência de dias</text>
 <text x="396" y="133" font-size="16" font-weight="600" text-anchor="end" fill="#1f2328">5</text>
 <text x="24" y="163" font-size="15" fill="#59636e">Repositórios públicos</text>
-<text x="396" y="163" font-size="16" font-weight="600" text-anchor="end" fill="#1f2328">4</text>
+<text x="396" y="163" font-size="16" font-weight="600" text-anchor="end" fill="#1f2328">3</text>
 </svg>
